@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Network operations report</title>
+<style>
+  :root { color-scheme: light; }
+  body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; margin: 0; background: #f6f7f9; color: #1f2933; }
+  main { max-width: 1100px; margin: 0 auto; padding: 32px 20px 60px; }
+  h1 { margin: 0 0 4px; }
+  .muted { color: #616e7c; margin: 0 0 24px; }
+  .summary { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; }
+  .metric { background: #fff; border: 1px solid #d9e2ec; border-radius: 10px; padding: 14px 18px; min-width: 130px; }
+  .metric strong { display: block; font-size: 24px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #d9e2ec; border-radius: 10px; overflow: hidden; margin-bottom: 24px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e4ebf2; vertical-align: top; }
+  th { background: #eef2f7; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+  tr:last-child td { border-bottom: none; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+  .badge.pass { background: #d7f5e3; color: #0a6b3d; }
+  .badge.fail { background: #fde2e1; color: #a61b1b; }
+  .badge.error { background: #fff1c2; color: #7a4b00; }
+  .device { background: #fff; border: 1px solid #d9e2ec; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+  .device h2 { margin: 0 0 14px; font-size: 20px; }
+  .device h2 span { color: #616e7c; font-size: 14px; font-weight: 400; }
+  .alert { background: #fff1c2; border-left: 4px solid #d99a00; padding: 10px 12px; }
+  details { margin-top: 12px; }
+  summary { cursor: pointer; color: #1d4ed8; font-weight: 600; }
+  pre { background: #0f172a; color: #e2e8f0; padding: 16px; border-radius: 8px; overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+<h1>Network operations report</h1>
+<p class="muted">Generated 2026-12-02T06:35:03.520329Z</p>
+<div class="summary">
+  <div class="metric"><strong>3</strong>devices</div>
+  <div class="metric"><strong>0</strong>errors</div>
+  <div class="metric"><strong>0</strong>drifted</div>
+  <div class="metric"><strong>9</strong>failed checks</div>
+</div>
+<table>
+<thead><tr><th>Device</th><th>Host</th><th>Status</th><th>Drift</th><th>Checks</th><th>Baseline</th></tr></thead>
+<tbody><tr><td>core-switch</td><td>10.20.99.11</td><td><span class="badge pass">PASS</span></td><td>no</td><td>10/10</td><td>new</td></tr><tr><td>access-switch</td><td>10.20.99.12</td><td><span class="badge pass">PASS</span></td><td>no</td><td>10/10</td><td>new</td></tr><tr><td>guest-switch</td><td>10.20.99.13</td><td><span class="badge fail">FAIL</span></td><td>no</td><td>1/10</td><td>new</td></tr></tbody>
+</table>
+<section class="device"><h2>core-switch <span>10.20.99.11</span></h2><table><thead><tr><th>Rule</th><th>Check</th><th>Severity</th><th>Status</th><th>Detail</th></tr></thead><tbody><tr><td>SSH-V2</td><td>SSH version 2 enforced</td><td>high</td><td><span class="badge pass">PASS</span></td><td>SSH version 2 is explicitly configured.</td></tr><tr><td>NO-TELNET</td><td>Telnet disabled on VTY lines</td><td>high</td><td><span class="badge pass">PASS</span></td><td>VTY lines accept SSH only.</td></tr><tr><td>NTP</td><td>NTP server configured</td><td>medium</td><td><span class="badge pass">PASS</span></td><td>At least one NTP server is configured.</td></tr><tr><td>LOGGING</td><td>Remote logging configured</td><td>medium</td><td><span class="badge pass">PASS</span></td><td>Logs are sent to a remote collector.</td></tr><tr><td>SNMP-DEFAULTS</td><td>No default SNMP community</td><td>high</td><td><span class="badge pass">PASS</span></td><td>No default SNMP community is configured.</td></tr><tr><td>ENABLE-SECRET</td><td>Enable secret used</td><td>high</td><td><span class="badge pass">PASS</span></td><td>An enable secret is configured.</td></tr><tr><td>PASSWORD-ENCRYPTION</td><td>Service password encryption enabled</td><td>low</td><td><span class="badge pass">PASS</span></td><td>Service password encryption is enabled.</td></tr><tr><td>LOGIN-CONTROL</td><td>VTY login is controlled</td><td>medium</td><td><span class="badge pass">PASS</span></td><td>AAA is enabled.</td></tr><tr><td>HTTP-DISABLED</td><td>HTTP server disabled</td><td>low</td><td><span class="badge pass">PASS</span></td><td>The HTTP server is disabled.</td></tr><tr><td>BANNER</td><td>Login banner configured</td><td>low</td><td><span class="badge pass">PASS</span></td><td>A login banner is configured.</td></tr></tbody></table></section><section class="device"><h2>access-switch <span>10.20.99.12</span></h2><table><thead><tr><th>Rule</th><th>Check</th><th>Severity</th><th>Status</th><th>Detail</th></tr></thead><tbody><tr><td>SSH-V2</td><td>SSH version 2 enforced</td><td>high</td><td><span class="badge pass">PASS</span></td><td>SSH version 2 is explicitly configured.</td></tr><tr><td>NO-TELNET</td><td>Telnet disabled on VTY lines</td><td>high</td><td><span class="badge pass">PASS</span></td><td>VTY lines accept SSH only.</td></tr><tr><td>NTP</td><td>NTP server configured</td><td>medium</td><td><span class="badge pass">PASS</span></td><td>At least one NTP server is configured.</td></tr><tr><td>LOGGING</td><td>Remote logging configured</td><td>medium</td><td><span class="badge pass">PASS</span></td><td>Logs are sent to a remote collector.</td></tr><tr><td>SNMP-DEFAULTS</td><td>No default SNMP community</td><td>high</td><td><span class="badge pass">PASS</span></td><td>No default SNMP community is configured.</td></tr><tr><td>ENABLE-SECRET</td><td>Enable secret used</td><td>high</td><td><span class="badge pass">PASS</span></td><td>An enable secret is configured.</td></tr><tr><td>PASSWORD-ENCRYPTION</td><td>Service password encryption enabled</td><td>low</td><td><span class="badge pass">PASS</span></td><td>Service password encryption is enabled.</td></tr><tr><td>LOGIN-CONTROL</td><td>VTY login is controlled</td><td>medium</td><td><span class="badge pass">PASS</span></td><td>Local login is configured.</td></tr><tr><td>HTTP-DISABLED</td><td>HTTP server disabled</td><td>low</td><td><span class="badge pass">PASS</span></td><td>The HTTP server is disabled.</td></tr><tr><td>BANNER</td><td>Login banner configured</td><td>low</td><td><span class="badge pass">PASS</span></td><td>A login banner is configured.</td></tr></tbody></table></section><section class="device"><h2>guest-switch <span>10.20.99.13</span></h2><table><thead><tr><th>Rule</th><th>Check</th><th>Severity</th><th>Status</th><th>Detail</th></tr></thead><tbody><tr><td>SSH-V2</td><td>SSH version 2 enforced</td><td>high</td><td><span class="badge fail">FAIL</span></td><td>Add &#x27;ip ssh version 2&#x27;.</td></tr><tr><td>NO-TELNET</td><td>Telnet disabled on VTY lines</td><td>high</td><td><span class="badge fail">FAIL</span></td><td>Telnet or all transports were found: transport input telnet ssh</td></tr><tr><td>NTP</td><td>NTP server configured</td><td>medium</td><td><span class="badge fail">FAIL</span></td><td>Add at least one &#x27;ntp server&#x27; entry.</td></tr><tr><td>LOGGING</td><td>Remote logging configured</td><td>medium</td><td><span class="badge fail">FAIL</span></td><td>Configure a remote syslog host.</td></tr><tr><td>SNMP-DEFAULTS</td><td>No default SNMP community</td><td>high</td><td><span class="badge fail">FAIL</span></td><td>Default SNMP community found: snmp-server community public RO</td></tr><tr><td>ENABLE-SECRET</td><td>Enable secret used</td><td>high</td><td><span class="badge fail">FAIL</span></td><td>A clear-text &#x27;enable password&#x27; is configured.</td></tr><tr><td>PASSWORD-ENCRYPTION</td><td>Service password encryption enabled</td><td>low</td><td><span class="badge fail">FAIL</span></td><td>Add &#x27;service password-encryption&#x27;.</td></tr><tr><td>LOGIN-CONTROL</td><td>VTY login is controlled</td><td>medium</td><td><span class="badge pass">PASS</span></td><td>Local login is configured.</td></tr><tr><td>HTTP-DISABLED</td><td>HTTP server disabled</td><td>low</td><td><span class="badge fail">FAIL</span></td><td>Disable the HTTP server with &#x27;no ip http server&#x27;.</td></tr><tr><td>BANNER</td><td>Login banner configured</td><td>low</td><td><span class="badge fail">FAIL</span></td><td>Add a login banner.</td></tr></tbody></table></section>
+</main>
+</body>
+</html>
